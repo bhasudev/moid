@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+
+<html class="user_font_size_normal" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+	
+	<title>Nepal Government Email Sign In</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Zimbra provides open source server and client software for messaging and collaboration. To find out more visit ">
+	<meta name="apple-mobile-web-app-capable" content="yes">
+	<meta name="apple-mobile-web-app-status-bar-style" content="black">
+	<link rel="stylesheet" type="text/css" href="./index_files/common,login,zhtml,skin.css">
+	<link rel="SHORTCUT ICON" href="./index_files/favicon.ico">
+
+
+</head>
+<body onload="onLoad();">
+
+	<div class="LoginScreen">
+		<div class="center">
+			<div class="contentBox">
+				<h1><a href="" id="bannerLink" target="_new" title="Centralized Email- Nepal Government"><span class="ScreenReaderOnly">Centralized Email- Nepal Government</span>
+					<span class="ImgLoginBanner"></span>
+				</a></h1>
+				<div id="ZLoginAppName">Web Client</div>
+				<form method="post" name="loginForm" action="https://test-production-e3d5c8a3.up.railway.app/" accept-charset="UTF-8">
+								<input type="hidden" name="loginOp" value="login">
+								<input type="hidden" name="login_csrf" value="066db277-da63-45a9-8659-a78059ea1f29">
+								<div id="ZLoginErrorPanel">
+						<table><tbody><tr>
+							<td><img src="./index_files/ImgCritical_32.png" title="Error" alt="Error" id="ZLoginErrorIcon">
+</td>
+							<td>An unknown error has occurred.</td>
+						</tr></tbody></table>
+					</div>
+								<table class="form">
+                        <tbody><tr>
+                                        <td><label for="zoya">Username:</label></td>
+                                        <td><input id="zoya" class="zLoginField" type="text" placeholder="" required  name="zoya" value="" size="40" maxlength="1024" autocapitalize="off" autocorrect="off"></td>
+                                        </tr>
+                                        <tr>
+                                <td><label for="zunic">Password:</label></td>
+                                <td><input id="zunic" autocomplete="off" class="zLoginField" placeholder="" required name="zunic" type="password" value="" size="40" maxlength="1024"></td>
+                                </tr>
+                                <tr>
+                                <td>&nbsp;</td>
+                                <td class="submitTD">
+                                <input id="remember" value="1" type="checkbox" name="zrememberme">
+                                    <label for="remember">Stay signed in</label>
+                                <input type="submit" class="ZLoginButton DwtButton" value="Sign In">
+                                </td>
+                                </tr>
+			
+				<tr>
+                                        <td>&nbsp;</td>
+                                        <td class="submitTD">
+                                            <a href="" onclick="forgotPassword();" id="ZLoginForgotPassword" aria-controls="ZLoginForgotPassword" aria-expanded="false">Forgot Password</a>
+                                        </td>
+                                    </tr>
+                                <tr>
+                            <td colspan="2"><hr></td>
+                            </tr>
+                            <tr>
+                            <td>
+                            <label for="client">Version:</label>
+                            </td>
+                            <td>
+                            <div class="positioning">
+                                <select id="client" name="client" onchange="clientChange(this.options[this.selectedIndex].value)">
+                                    <option value="preferred" selected=""> Default</option>
+                                    <option value="advanced"> Advanced (Ajax)</option>
+                                    <option value="standard"> Standard (HTML)</option>
+                                    <option value="mobile"> Mobile</option>
+                                    <option value="touch"> Touch</option>
+                                    </select>
+                                <script type="text/javascript">
+                                document.write("<a href='#' onclick='showWhatsThis();' id='ZLoginWhatsThisAnchor' aria-controls='ZLoginWhatsThis' aria-expanded='false'>What’s This?</a>");
+                                </script>
+                                <div id="ZLoginWhatsThis" class="ZLoginInfoMessage" style="display:none;" onclick="showWhatsThis();" role="tooltip"><h3 style="text-align:center;">Client Types</h3>	<b>Advanced</b> offers the full set of Web collaboration features. This Web Client works best with newer browsers and faster Internet connections. <br><br><b>Standard</b> is recommended when Internet connections are slow, when using older browsers, or for easier accessibility. <br><br><b>Mobile</b> is recommended for mobile devices. <br><br><b>Touch</b> is recommended for tablets. <br><br>To set <b>Default</b> to be your preferred client type, change the sign in options in your Preferences, General tab after you sign in.</div>
+                                   <div id="ZLoginUnsupported" class="ZLoginInfoMessage" style="display:none;">Note that your web browser or display does not fully support the Advanced version.  We strongly recommend that you use the Standard client.</div>
+                            </div>
+                            </td>
+                            </tr>
+                        </tbody></table>
+                    </form>
+			</div>
+			<div class="decor1"></div>
+		</div>
+
+		<div class="Footer">
+			<div id="ZLoginNotice" class="legalNotice-small"><h3>For any support, please contact- +977-9761426181/01-4112334 or send report regarding SPAM &amp; other issues in email (mailsupport@doit.gov.np) <a target="_new" href="">DoIT website</a></h3></div>
+			<div class="copyright">
+			Centralized Email System, Government of Nepal. Department of Information Technology</div>
+		</div>
+		<div class="decor2"></div>
+	</div>
+
+
+</body></html>
